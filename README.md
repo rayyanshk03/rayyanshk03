@@ -14,3 +14,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://ghstats.dev/api/card?username=rayyanshk03" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rayyanshk03&theme=tokyonight&hide_border=true" />
+</p>
+
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://ghstats.dev/api/languages?username=rayyanshk03" />
+</p>
+
