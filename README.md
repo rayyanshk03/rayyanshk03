@@ -1,29 +1,17 @@
 <p align="center">
   <img src="./loss-landscape.svg" alt="Optimizers descending a loss landscape" width="100%">
 </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" alt="MohammadRayyan Shaikh: AI/ML, LLM agents, quant" width="100%">
-</picture>
+<h3 align="center">Tech stack</h3>
 
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="Python, FastAPI, React, Vite, Tailwind, Postgres, Claude API, Three.js, Framer, GSAP, Supabase, Vercel, Render, Railway, Cloudflare, Replit" width="100%"></picture></p>
 
-<p align="center">3rd-year CSE at IIIT Dharwad, minor in Generative AI.<br>I build LLM systems, autonomous agents and RAG pipelines.</p>
-
-<br>
-
-<h3 align="center">Selected work</h3>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
-  <img src="./assets/work-light.svg" alt="SiteGuard AI, Vyora, FlowForge, WorkVerse" width="100%">
-</picture>
-
-<br>
+<h3 align="center">Top repositories</h3>
 
 <p align="center">
-  <a href="https://github.com/rayyanshk03/site-guard-ai">SiteGuard AI</a> ·
-  <a href="https://track2temp.vercel.app">Live site</a> ·
-  <a href="https://linkedin.com/in/rayyan-shaikh-2a6b72308/">LinkedIn</a> ·
-  <a href="https://youtube.com/@orion_axis">YouTube</a>
+  <a href="https://github.com/rayyanshk03/site-guard-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/siteguard-dark.svg"><img src="./assets/siteguard-light.svg" alt="SiteGuard AI" width="49%"></picture></a>
+  <a href="https://github.com/rayyanshk03?tab=repositories&q=vyora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/vyora-dark.svg"><img src="./assets/vyora-light.svg" alt="Vyora" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rayyanshk03?tab=repositories&q=flowforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flowforge-dark.svg"><img src="./assets/flowforge-light.svg" alt="FlowForge" width="49%"></picture></a>
+  <a href="https://github.com/rayyanshk03?tab=repositories&q=workverse"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workverse-dark.svg"><img src="./assets/workverse-light.svg" alt="WorkVerse" width="49%"></picture></a>
 </p>
